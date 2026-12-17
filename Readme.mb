@@ -1,1 +1,41 @@
-
+# Portfólio Pessoal — Brendo Henderson
+<p align="center"> <img src="imgs/Brendo_Henderson.jpeg" width="150" style="border-radius: 50%;" alt="Foto de Brendo Henderson"> </p>
+<h3 align="center">Meu espaço na Web | Desenvolvedor Front-End em formação 🚀</h3>
+<p align="center"> <a href="https://www.linkedin.com/in/brendo-henderson-641377356/">LinkedIn</a> • <a href="https://www.instagram.com/brendo.henderson/">Instagram</a> </p>
+## Sobre o projeto
+Este projeto consiste no desenvolvimento de um portfólio pessoal, criado com o objetivo de apresentar minha trajetória acadêmica e profissional, meus conhecimentos, interesses na área de tecnologia e projetos desenvolvidos.
+O site foi desenvolvido como parte das atividades de aprendizagem do Programa Trilhas Maranhão, na formação de Front-End, proporcionando a aplicação prática dos conhecimentos adquiridos em desenvolvimento web.
+A proposta é construir um espaço digital de apresentação profissional, reunindo informações pessoais, experiências, projetos e formas de contato.
+## Objetivos
+•	Aplicar na prática os conhecimentos de desenvolvimento Front-End.
+•	Desenvolver páginas web utilizando HTML e CSS.
+•	Criar uma interface visual organizada e intuitiva.
+•	Apresentar minha trajetória e meus objetivos profissionais.
+•	Construir uma presença digital e um portfólio de projetos.
+## Tecnologias utilizadas
+As seguintes tecnologias foram utilizadas no desenvolvimento:
+HTML5
+CSS3
+## Funcionalidades
+### Página inicial
+•	Apresentação com foto e nome.
+•	Identificação como desenvolvedor Front-End em formação.
+•	Botões de navegação.
+•	Acesso aos certificados.
+•	Links para redes sociais.
+### Sobre mim
+•	Apresentação da trajetória acadêmica e profissional.
+•	Descrição dos conhecimentos em tecnologia.
+•	Apresentação dos interesses e objetivos profissionais.
+### Projetos
+•	Área destinada à apresentação dos projetos desenvolvidos.
+•	Organização visual em cards.
+•	Espaço para links de acesso aos trabalhos.
+## Como executar o projeto
+Você pode visualizar o projeto localmente seguindo estas etapas:
+1.	Faça o download ou clone este repositório.
+2.	Extraia os arquivos, caso tenha feito o download.
+3.	Abra a pasta do projeto no Visual Studio Code.
+4.	Localize o arquivo index.html.
+5.	Abra o arquivo no navegador ou utilize a extensão Live Server do VS Code.
+<p align="center"> Desenvolvido com 💜 por <strong>Brendo Henderson</strong>. </p>
